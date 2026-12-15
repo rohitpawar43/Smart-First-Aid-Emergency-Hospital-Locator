@@ -9,16 +9,6 @@
 
 - [@rohitpawar43](https://github.com/rohitpawar43)
 
----
-
-## Team Members
-
-| Name               | Role / Contribution                     |
-|-------------------|----------------------------------------|
-| Rohit Pawar        | Frontend & React Implementation        |
-| Vaishnavi Shendge  | Backend & Database Integration         |
-| Payal Karvande     | UI/UX Design & Testing                 |
-| Pratiksha Raskar   | API Integration & Documentation        |
 
 ---
 
